@@ -1,2 +1,2 @@
 - [Home](./)
-- [Wealth Tracker](./Wealth-Tracker.md)
+- [Wealth Tracker](Wealth-Tracker)
