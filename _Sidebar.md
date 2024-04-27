@@ -1,2 +1,2 @@
-- [Home]()
+- [Home](Home)
 - [Wealth Tracker](Wealth-Tracker)
